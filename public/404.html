@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Saaqeb | Software Engineer at Meta</title>
+  <script>
+    // Single Page Apps for GitHub Pages
+    // https://github.com/rafgraph/spa-github-pages
+    // GitHub Pages serves this file for any unknown path (e.g. /search).
+    // Redirect to / with the original path encoded, so index.html can
+    // restore it before React Router loads. No visual change.
+    var pathSegmentsToKeep = 0;
+    var l = window.location;
+    l.replace(
+      l.protocol + '//' + l.hostname + (l.port ? ':' + l.port : '') +
+      l.pathname.split('/').slice(0, 1 + pathSegmentsToKeep).join('/') + '/?/' +
+      l.pathname.slice(1).split('/').slice(pathSegmentsToKeep).join('/').replace(/&/g, '~and~') +
+      (l.search ? '&' + l.search.slice(1).replace(/&/g, '~and~') : '') +
+      l.hash
+    );
+  </script>
+</head>
+<body>
+  <noscript>
+    <main>
+      <h1>Saaqeb</h1>
+      <p><a href="https://saaqebs.com/">Home</a> | <a href="https://saaqebs.com/search">Search</a></p>
+    </main>
+  </noscript>
+</body>
+</html>
